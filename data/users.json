@@ -1,0 +1,20 @@
+{
+  "user_demo_79btu07": {
+    "id": "user_demo_79btu07",
+    "username": "demo",
+    "passwordHash": "$2b$10$oLa4Bk1wfjj0LGxMQCIoneEmx0bfBSKkxFY8T4ySmxM2uXt7saxsa",
+    "balance": 5000,
+    "role": "user",
+    "isBanned": false,
+    "createdAt": "2026-05-22T09:15:40.688Z"
+  },
+  "user_admin_n24u9t7": {
+    "id": "user_admin_n24u9t7",
+    "username": "admin",
+    "passwordHash": "$2b$10$.4Ahdn22SDRVAKbgJL3DkO.dmNi9VssGzGm838iT0RUUIRCTpqGgu",
+    "balance": 1000000,
+    "role": "admin",
+    "isBanned": false,
+    "createdAt": "2026-05-22T09:15:40.761Z"
+  }
+}

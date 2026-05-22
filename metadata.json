@@ -1,0 +1,6 @@
+{
+  "name": "Aviator Crash Game",
+  "description": "A high-fidelity real-time full-stack Aviator crash game platform with real-time multiplayer flight ticker, virtual betting wallet, interactive live player feed, statistics dashboard, and robust administration panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
